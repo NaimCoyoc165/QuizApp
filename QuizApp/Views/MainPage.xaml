@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="QuizApp.Views.MainPage"
+             Title="Inicio">
+    <Grid
+        RowDefinitions="*,*,Auto">
+
+        <Grid
+        Grid.Row="0"
+        Grid.Column="0"
+        ColumnDefinitions="Auto,*,Auto">
+            <ImageButton
+            Grid.Row="0"
+            Grid.Column="0"
+            Source="arrow_left_nav_icon.png"
+                Clicked="OnPreviousQuestionButtonClicked"/>
+
+            <Border
+            Grid.Row="0"
+            Grid.Column="1"
+            Stroke="Gray"
+            BackgroundColor="LightGray">
+
+                <Label
+                Text="{Binding Path=TextoDeLaPregunta}"
+                HorizontalOptions="Center"
+                VerticalOptions="Center"
+                FontSize="Medium"
+                HorizontalTextAlignment="Center"
+                TextColor="Black"/>
+
+
+            </Border>
+
+            <ImageButton
+            Grid.Row="0"
+            Grid.Column="2"
+            Source="arrow_right_nav_icon.png"
+                Clicked="OnNextQuestionButtonClicked"/>
+        </Grid>
+
+        <HorizontalStackLayout
+            Grid.Row="1"
+            Grid.Column="0"
+            Spacing="36"
+            HorizontalOptions="Center">
+            <Button
+                Text="Cierto"
+                VerticalOptions="Center"
+                Clicked="OnTrueButtonClicked"/>
+            <Button
+                Text="Falso"
+                VerticalOptions="Center"
+                Clicked="OnFalseButtonClicked"/>
+        </HorizontalStackLayout>
+        <Label
+            Grid.Row="2"
+            Grid.Column="0"
+            Text="{Binding Path=TextoDelResultado}"
+            Margin="36"
+            HorizontalOptions="Center"
+            VerticalOptions="Center"
+            FontSize="Medium"/>
+        
+    </Grid>
+</ContentPage>

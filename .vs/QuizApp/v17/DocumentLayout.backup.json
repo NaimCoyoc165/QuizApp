@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\shais\\source\\repos\\Dadm\\QuizApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7020442A-DACB-4F8F-8BCC-AB04F611EFC2}|QuizApp\\QuizApp.csproj|c:\\users\\shais\\source\\repos\\dadm\\quizapp\\quizapp\\views\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{7020442A-DACB-4F8F-8BCC-AB04F611EFC2}|QuizApp\\QuizApp.csproj|solutionrelative:quizapp\\views\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7020442A-DACB-4F8F-8BCC-AB04F611EFC2}|QuizApp\\QuizApp.csproj|c:\\users\\shais\\source\\repos\\dadm\\quizapp\\quizapp\\views\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7020442A-DACB-4F8F-8BCC-AB04F611EFC2}|QuizApp\\QuizApp.csproj|solutionrelative:quizapp\\views\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7020442A-DACB-4F8F-8BCC-AB04F611EFC2}|QuizApp\\QuizApp.csproj|c:\\users\\shais\\source\\repos\\dadm\\quizapp\\quizapp\\models\\pregunta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7020442A-DACB-4F8F-8BCC-AB04F611EFC2}|QuizApp\\QuizApp.csproj|solutionrelative:quizapp\\models\\pregunta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7020442A-DACB-4F8F-8BCC-AB04F611EFC2}|QuizApp\\QuizApp.csproj|c:\\users\\shais\\source\\repos\\dadm\\quizapp\\quizapp\\models\\bancodepreguntas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7020442A-DACB-4F8F-8BCC-AB04F611EFC2}|QuizApp\\QuizApp.csproj|solutionrelative:quizapp\\models\\bancodepreguntas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7020442A-DACB-4F8F-8BCC-AB04F611EFC2}|QuizApp\\QuizApp.csproj|c:\\users\\shais\\source\\repos\\dadm\\quizapp\\quizapp\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7020442A-DACB-4F8F-8BCC-AB04F611EFC2}|QuizApp\\QuizApp.csproj|solutionrelative:quizapp\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\shais\\source\\repos\\Dadm\\QuizApp\\QuizApp\\ViewModels\\MainViewModel.cs",
+              "RelativeDocumentMoniker": "QuizApp\\ViewModels\\MainViewModel.cs",
+              "ToolTip": "C:\\Users\\shais\\source\\repos\\Dadm\\QuizApp\\QuizApp\\ViewModels\\MainViewModel.cs",
+              "RelativeToolTip": "QuizApp\\ViewModels\\MainViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T20:22:24.432Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BancoDePreguntas.cs",
+              "DocumentMoniker": "C:\\Users\\shais\\source\\repos\\Dadm\\QuizApp\\QuizApp\\Models\\BancoDePreguntas.cs",
+              "RelativeDocumentMoniker": "QuizApp\\Models\\BancoDePreguntas.cs",
+              "ToolTip": "C:\\Users\\shais\\source\\repos\\Dadm\\QuizApp\\QuizApp\\Models\\BancoDePreguntas.cs",
+              "RelativeToolTip": "QuizApp\\Models\\BancoDePreguntas.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T22:21:57.041Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Pregunta.cs",
+              "DocumentMoniker": "C:\\Users\\shais\\source\\repos\\Dadm\\QuizApp\\QuizApp\\Models\\Pregunta.cs",
+              "RelativeDocumentMoniker": "QuizApp\\Models\\Pregunta.cs",
+              "ToolTip": "C:\\Users\\shais\\source\\repos\\Dadm\\QuizApp\\QuizApp\\Models\\Pregunta.cs",
+              "RelativeToolTip": "QuizApp\\Models\\Pregunta.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T21:34:07.785Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\shais\\source\\repos\\Dadm\\QuizApp\\QuizApp\\Views\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "QuizApp\\Views\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\shais\\source\\repos\\Dadm\\QuizApp\\QuizApp\\Views\\MainPage.xaml.cs",
+              "RelativeToolTip": "QuizApp\\Views\\MainPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T20:46:58.416Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\shais\\source\\repos\\Dadm\\QuizApp\\QuizApp\\Views\\MainPage.xaml",
+              "RelativeDocumentMoniker": "QuizApp\\Views\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\shais\\source\\repos\\Dadm\\QuizApp\\QuizApp\\Views\\MainPage.xaml",
+              "RelativeToolTip": "QuizApp\\Views\\MainPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-24T20:46:13.777Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
