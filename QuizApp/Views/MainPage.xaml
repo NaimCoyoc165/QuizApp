@@ -2,6 +2,7 @@
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              x:Class="QuizApp.Views.MainPage"
+             xmlns:system="clr-namespace:System;assembly=mscorlib"
              Title="Inicio">
     <Grid
         RowDefinitions="*,*,Auto">
@@ -14,7 +15,7 @@
             Grid.Row="0"
             Grid.Column="0"
             Source="arrow_left_nav_icon.png"
-                Clicked="OnPreviousQuestionButtonClicked"/>
+            Command="{Binding Path=PreguntaAnteriorCommand}"/>
 
             <Border
             Grid.Row="0"
@@ -37,7 +38,7 @@
             Grid.Row="0"
             Grid.Column="2"
             Source="arrow_right_nav_icon.png"
-                Clicked="OnNextQuestionButtonClicked"/>
+            Command="{Binding Path=PreguntaSiguienteCommand}"/>
         </Grid>
 
         <HorizontalStackLayout
@@ -48,11 +49,23 @@
             <Button
                 Text="Cierto"
                 VerticalOptions="Center"
-                Clicked="OnTrueButtonClicked"/>
+                Command="{Binding Path=CiertoCommand}"
+                >
+                <Button.CommandParameter>
+                    <system:Boolean>True
+                    </system:Boolean>
+                </Button.CommandParameter>
+            </Button>
             <Button
                 Text="Falso"
                 VerticalOptions="Center"
-                Clicked="OnFalseButtonClicked"/>
+                Command="{Binding Path=FalsoCommand}"
+                    >
+                <Button.CommandParameter>
+                    <system:Boolean>False
+                    </system:Boolean>
+                </Button.CommandParameter>
+            </Button>
         </HorizontalStackLayout>
         <Label
             Grid.Row="2"
