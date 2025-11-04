@@ -1,9 +1,10 @@
 {
   "version": 2,
-  "dgSpecHash": "b6fRu/vra+o=",
+  "dgSpecHash": "Jd9P+x4zG0Y=",
   "success": true,
   "projectFilePath": "C:\\Users\\shais\\source\\repos\\Dadm\\QuizApp\\QuizApp\\QuizApp.csproj",
   "expectedPackageFiles": [
+    "C:\\Users\\shais\\.nuget\\packages\\communitytoolkit.mvvm\\8.4.0\\communitytoolkit.mvvm.8.4.0.nupkg.sha512",
     "C:\\Users\\shais\\.nuget\\packages\\googlegson\\2.13.0.1\\googlegson.2.13.0.1.nupkg.sha512",
     "C:\\Users\\shais\\.nuget\\packages\\microsoft.extensions.configuration\\9.0.5\\microsoft.extensions.configuration.9.0.5.nupkg.sha512",
     "C:\\Users\\shais\\.nuget\\packages\\microsoft.extensions.configuration.abstractions\\9.0.5\\microsoft.extensions.configuration.abstractions.9.0.5.nupkg.sha512",
